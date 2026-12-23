@@ -274,7 +274,7 @@ This project serves as a comprehensive introduction to SQL for data analysts, co
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gokuluthash/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gokuluthash)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gokuluthash@gmail.com)
 
 This project is part of a SQL and data analytics portfolio, demonstrating foundational PostgreSQL skills in database setup, data cleaning, exploratory analysis, and answering business questions with SQL.
 
