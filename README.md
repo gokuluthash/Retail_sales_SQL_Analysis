@@ -267,18 +267,6 @@ GROUP BY shift
 
 This project serves as a comprehensive introduction to SQL for data analysts, covering database setup, data cleaning, exploratory data analysis, and business-driven SQL queries. The findings from this project can help drive business decisions by understanding sales patterns, customer behavior, and product performance.
 
-## How to Use
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/gokulthash/Retail_sales_SQL_Analysis.git
-   ```
-2. **Open PostgreSQL:** Use PostgreSQL with pgAdmin or another SQL client.
-3. **Create the Database:** Run the database creation statement in `Retail_Sales_Analysis.sql` to create `p1_retail_db`.
-4. **Load the Dataset:** Import `Retail_Sales_Dataset.csv` into the `retail_sales` table, ensuring the column order and data types match the table definition in the SQL script.
-5. **Run the SQL Script:** Execute the remaining statements in `Retail_Sales_Analysis.sql` to perform data exploration, cleaning, and business analysis.
-6. **Explore the Results:** Review the query outputs and modify the queries to investigate additional retail sales questions.
-
 ## Author
 
 This project is part of a SQL and data analytics portfolio, demonstrating foundational PostgreSQL skills in database setup, data cleaning, exploratory analysis, and answering business questions with SQL.
