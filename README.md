@@ -20,7 +20,7 @@
 ## Project Overview
 
 **Project Title:** Retail Sales Analysis  
- **Database:** `p1_retail_db`  
+ **Database:** `sql_project_p1`  
 **Database Table:** `retail_sales`
 
 This project demonstrates SQL skills and techniques commonly used by data analysts to explore, clean, and analyze retail sales data. It covers database and table creation, data exploration, missing-value checks, data cleaning, and business-focused SQL analysis using PostgreSQL.
