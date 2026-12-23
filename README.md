@@ -11,7 +11,7 @@
 
 **An SQL-based retail sales analysis project** focused on exploring transaction data, checking data quality, and answering business questions to understand sales performance, customer purchasing patterns, and sales trends.
 
-[Overview](#project-overview) · [Objectives](#objectives) · [Dataset](#dataset) · [Repository Structure](#repository-structure) · [SQL Analysis Pipeline](#sql-analysis-pipeline) · [Business Questions](#data-analysis--findings) · [Findings](#findings) · [How to Use](#how-to-use)
+[Overview](#project-overview) · [Objectives](#objectives) · [Dataset](#dataset) · [Repository Structure](#repository-structure) · [SQL Analysis Pipeline](#sql-analysis-pipeline) · [Business Questions](#data-analysis--findings) · [Findings](#findings) 
 
 </div>
 
@@ -20,8 +20,7 @@
 ## Project Overview
 
 **Project Title:** Retail Sales Analysis  
-**Project Level:** Beginner  
-**Database:** `p1_retail_db`  
+ **Database:** `p1_retail_db`  
 **Database Table:** `retail_sales`
 
 This project demonstrates SQL skills and techniques commonly used by data analysts to explore, clean, and analyze retail sales data. It covers database and table creation, data exploration, missing-value checks, data cleaning, and business-focused SQL analysis using PostgreSQL.
