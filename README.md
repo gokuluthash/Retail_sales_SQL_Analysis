@@ -269,5 +269,12 @@ This project serves as a comprehensive introduction to SQL for data analysts, co
 
 ## Author
 
+**Gokul Raj J**  
+*Aspiring Data Analyst*
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB_URL)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+
 This project is part of a SQL and data analytics portfolio, demonstrating foundational PostgreSQL skills in database setup, data cleaning, exploratory analysis, and answering business questions with SQL.
 
